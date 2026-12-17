@@ -1,3 +1,5 @@
+## [1.1.93](https://github.com/magefayre/magefayre.com/compare/v1.1.92...v1.1.93) (2026-12-17)
+
 ## [1.1.92](https://github.com/magefayre/magefayre.com/compare/v1.1.91...v1.1.92) (2026-12-16)
 
 ## [1.1.91](https://github.com/magefayre/magefayre.com/compare/v1.1.90...v1.1.91) (2026-12-16)
