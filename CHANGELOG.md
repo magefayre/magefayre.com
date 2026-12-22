@@ -1,3 +1,9 @@
+## [1.1.97](https://github.com/magefayre/magefayre.com/compare/v1.1.96...v1.1.97) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency sass to v2.3.0 ([#338](https://github.com/magefayre/magefayre.com/issues/338)) ([eed18ef](https://github.com/magefayre/magefayre.com/commit/eed18ef088dbdad51092974b0b2230b633ced50e))
+
 ## [1.1.96](https://github.com/magefayre/magefayre.com/compare/v1.1.95...v1.1.96) (2026-12-22)
 
 ### Bug Fixes
