@@ -1,3 +1,9 @@
+## [1.1.96](https://github.com/magefayre/magefayre.com/compare/v1.1.95...v1.1.96) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency @newhighsco/press-start to v2.11.1 ([#337](https://github.com/magefayre/magefayre.com/issues/337)) ([8dfd282](https://github.com/magefayre/magefayre.com/commit/8dfd28273e469615aab3fc21f128bf4d8ecfe3e7))
+
 ## [1.1.95](https://github.com/magefayre/magefayre.com/compare/v1.1.94...v1.1.95) (2026-12-19)
 
 ## [1.1.94](https://github.com/magefayre/magefayre.com/compare/v1.1.93...v1.1.94) (2026-12-17)
